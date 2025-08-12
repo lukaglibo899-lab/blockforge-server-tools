@@ -1,0 +1,9 @@
+{
+  "project": "BlockForge",
+  "version": "1.0",
+  "environment": "development",
+  "max_players": 30,
+  "backup_interval_minutes": 60,
+  "developer": "ByteWolf27",
+  "internal_project_id": "BF-2048"
+}
